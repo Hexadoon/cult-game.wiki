@@ -1,7 +1,7 @@
 **Sprint Planning 6/2/2020**
 **1:00-2:00**
 
-**	Ice breaker
+-	Ice breaker
 -	Discuss scrum and how the project will be managed/ github and wiki
 -	We will create tasks which will be assigned for sprints
 -	Breaking tasks down into bullets and estimating and logging hours
