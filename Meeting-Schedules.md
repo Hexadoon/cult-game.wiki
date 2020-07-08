@@ -21,3 +21,11 @@
 - Create working agreement
 - Create and assign tasks
 - Figure out time for ice breaker meeting
+
+**Sprint Planning 7/10/2020**
+**1:00-2:00**
+
+- Show progress and close tasks
+- Brainstorm name for game
+- Fill backlog some more and prioritize tasks
+- Assign tasks
