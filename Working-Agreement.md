@@ -1,0 +1,6 @@
+- Address problems with the producer ASAP
+- Communication is key
+- Remember to log hours
+- Check in every day
+- Always come on time to meetings
+- Don’t fear conflict
