@@ -29,3 +29,11 @@
 - Brainstorm name for game
 - Fill backlog some more and prioritize tasks
 - Assign tasks
+
+
+**Sprint Planning 7/13/2020**
+**1:00-2:00**
+
+- Hold Sprint Retrospective
+- Show progress and close tasks
+- Assign tasks
