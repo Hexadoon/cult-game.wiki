@@ -7,3 +7,9 @@ Did ice breaker. Explained how project will be managed. Described how sprints wi
 **1:02-1:42**
 
 Went over logging hours. Went over what was done during the sprint. Player would have magic staff. Cultists can fire plasma balls from their hands. Discussed types of weapons and enemies we are thinking about implementing. We will start with developing the players staff, but we want to differentiate it enough from Heretic. We discussed having innocent people running around that the player can kill. Sammy can start programming for weapons that we don’t have designed yet, he will work on the dagger this sprint. Myrissa will focus on designing game assets while Ryan will work on designing the first level of the game. We created and assigned new tasks. We came up with a working agreement. We will be using GZDoom to test the game. Sunday at 7 meeting to play Sammy’s hangman. 
+
+
+**Sprint Planning 7/10/2020**
+**1:08-1:47**
+
+Went over list of items Myrissa made. Have first cultist player encounters stand still while attacking, then have others slowly walk as they attack. Charge time when cultist stands still to attack. Team will keep in mind potential names for the game and will decide later in the project. Nobody is expected to work during the weekends, but anyone can assign themselves tasks over the weekend if they want to. Added tasks to backlog, prioritized them, and assigned tasks for the weekend. 
