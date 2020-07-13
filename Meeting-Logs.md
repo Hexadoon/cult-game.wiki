@@ -13,3 +13,8 @@ Went over logging hours. Went over what was done during the sprint. Player would
 **1:08-1:47**
 
 Went over list of items Myrissa made. Have first cultist player encounters stand still while attacking, then have others slowly walk as they attack. Charge time when cultist stands still to attack. Team will keep in mind potential names for the game and will decide later in the project. Nobody is expected to work during the weekends, but anyone can assign themselves tasks over the weekend if they want to. Added tasks to backlog, prioritized them, and assigned tasks for the weekend. 
+
+**Sprint Planning 7/13/2020**
+**1:02-1:48**
+
+Held sprint retrospective. We reviewed our work and closed some of our tasks. Sammy and Ryan talked about issues facing getting the Basic Cultist enemy to work in game. Maybe having all the sprites implemented would fix some of the issues we are facing with the cultist. We figured out that markers before and after the sprite files were preventing the code from working, but now the Cultist is invisible in game. We assigned tasks for next sprint. 
