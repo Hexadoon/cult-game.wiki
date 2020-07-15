@@ -44,4 +44,5 @@
 
 - Show progress and close tasks
 - Talk about repository
+- Remind about logging hours
 - Assign tasks
