@@ -18,3 +18,14 @@ Went over list of items Myrissa made. Have first cultist player encounters stand
 **1:02-1:48**
 
 Held sprint retrospective. We reviewed our work and closed some of our tasks. Sammy and Ryan talked about issues facing getting the Basic Cultist enemy to work in game. Maybe having all the sprites implemented would fix some of the issues we are facing with the cultist. We figured out that markers before and after the sprite files were preventing the code from working, but now the Cultist is invisible in game. We assigned tasks for next sprint. 
+
+
+**Sprint Planning 7/15/2020**
+**1:03-1:35**
+
+Showed progress, closed tasks, and assigned new tasks. Have files put in the repository and keep that as up to date as possible. 
+
+**Sprint Planning 7/17/2020**
+**1:01-1:31**
+
+Went over how red cross cannot be used in video games so Myrissa will make changes to the health packs. Basic staff works, but we are thinking of adding a more powerful secondary fire with a long charge-up. Team is happy with how the Cultist building looks but something should be in the center on top. Will set up invisible 3D walls in some areas to allow some railings to be jumped over. Closed tasks and assigned new tasks for the weekend. Set up time to meet again to play a game on Sunday at 7.
