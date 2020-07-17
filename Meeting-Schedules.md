@@ -46,3 +46,16 @@
 - Talk about repository
 - Remind about logging hours
 - Assign tasks
+
+**Sprint Planning 7/17/2020**
+**1:00-2:00**
+
+- Show progress and close tasks
+- Assign tasks
+
+**Sprint Planning 7/20/2020**
+**1:00-2:00**
+
+- Hold retrospective
+- Show progress and close tasks
+- Assign tasks
