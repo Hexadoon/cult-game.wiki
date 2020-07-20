@@ -29,3 +29,9 @@ Showed progress, closed tasks, and assigned new tasks. Have files put in the rep
 **1:01-1:31**
 
 Went over how red cross cannot be used in video games so Myrissa will make changes to the health packs. Basic staff works, but we are thinking of adding a more powerful secondary fire with a long charge-up. Team is happy with how the Cultist building looks but something should be in the center on top. Will set up invisible 3D walls in some areas to allow some railings to be jumped over. Closed tasks and assigned new tasks for the weekend. Set up time to meet again to play a game on Sunday at 7.
+
+
+**Sprint Planning 7/20/2020**
+**1:01-1:46**
+
+Held sprint retrospective. Have cultist at start turned away from player that will drop staff on death. Player starts with dagger and with stab him. Make either one cultist that drops staff or have all of them drop staffs that replenish ammo. Sammy did not get to programming health, ammo, and powerup pickups this weekend. Potions will be powerups to increase speed, damage dealt, and decrease damage taken. Created and assigned tasks. 
