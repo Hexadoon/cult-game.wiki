@@ -59,3 +59,10 @@
 - Hold retrospective
 - Show progress and close tasks
 - Assign tasks
+
+**Sprint Planning 7/20/2020**
+**1:00-2:00**
+
+- Show progress and close tasks
+- Assign tasks
+- Brainstorm name
