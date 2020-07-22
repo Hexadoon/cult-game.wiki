@@ -35,3 +35,9 @@ Went over how red cross cannot be used in video games so Myrissa will make chang
 **1:01-1:46**
 
 Held sprint retrospective. Have cultist at start turned away from player that will drop staff on death. Player starts with dagger and with stab him. Make either one cultist that drops staff or have all of them drop staffs that replenish ammo. Sammy did not get to programming health, ammo, and powerup pickups this weekend. Potions will be powerups to increase speed, damage dealt, and decrease damage taken. Created and assigned tasks. 
+
+
+**Sprint Planning 7/22/2020**
+**1:02-1:41**
+
+Team was not getting message notifications in Discord, they were asked to check the chat more often. Team showed off what was done during last sprint. Sammy got done the health pickups and Player will start with only dagger and will kill cultist from behind to get staff. Dagger will replace the fist and the staff will replace the pistol. We created and assigned tasks for the next sprint. We will focus on getting one more enemy finished and if we have time we will implement one more weapon. We brainstormed ideas for the name. List will be put in the Wiki where anyone can add their ideas whenever they think of new ones. 
