@@ -16,5 +16,7 @@ Welcome to the cult-game wiki!
 ### Brainstorm Names
 
 Cultivate a Plan
+
 Forsaken (also a 1998 game)
+
 Faithless
