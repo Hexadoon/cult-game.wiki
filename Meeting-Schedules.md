@@ -60,9 +60,16 @@
 - Show progress and close tasks
 - Assign tasks
 
-**Sprint Planning 7/20/2020**
+**Sprint Planning 7/22/2020**
 **1:00-2:00**
 
 - Show progress and close tasks
 - Assign tasks
 - Brainstorm name
+
+**Sprint Planning 7/24/2020**
+**1:00-2:00**
+
+- Go over README
+- Show progress and close tasks
+- Assign tasks
