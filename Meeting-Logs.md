@@ -41,3 +41,8 @@ Held sprint retrospective. Have cultist at start turned away from player that wi
 **1:02-1:41**
 
 Team was not getting message notifications in Discord, they were asked to check the chat more often. Team showed off what was done during last sprint. Sammy got done the health pickups and Player will start with only dagger and will kill cultist from behind to get staff. Dagger will replace the fist and the staff will replace the pistol. We created and assigned tasks for the next sprint. We will focus on getting one more enemy finished and if we have time we will implement one more weapon. We brainstormed ideas for the name. List will be put in the Wiki where anyone can add their ideas whenever they think of new ones. 
+
+**Sprint Planning 7/24/2020**
+**1:02-1:32**
+
+Went over README expectations. Ryan will write everything for it and Sammy will format everything. Went over previous tasks. Blue potion is 30% less damage, red potion doubles damage for 10 seconds, green potion reduces enemy damage by 50 percent for 15 seconds. Ammo gives 13 ammo. Max of 666 ammo. Went over presentation. Ryan will start presentation and share it with everyone on Google Slides. In addition to what we went over in the last presentation, we will also touch on art direction. We created and assigned tasks for the weekend.
