@@ -72,4 +72,5 @@
 
 - Go over README
 - Show progress and close tasks
+- Go over presentation
 - Assign tasks
