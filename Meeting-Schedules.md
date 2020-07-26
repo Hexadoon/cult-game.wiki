@@ -78,6 +78,7 @@
 **Sprint Planning 7/27/2020**
 **1:00-2:00**
 
+- Hold retrospective
 - Show progress and close tasks
 - Go over presentation
 - Assign tasks
