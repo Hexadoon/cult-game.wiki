@@ -82,3 +82,11 @@
 - Show progress and close tasks
 - Go over presentation
 - Assign tasks
+
+
+**Sprint Planning 7/29/2020**
+**1:00-2:00**
+
+- Show progress and close tasks
+- Assign tasks
+- Go over presentation
