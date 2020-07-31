@@ -46,3 +46,19 @@ Team was not getting message notifications in Discord, they were asked to check 
 **1:02-1:32**
 
 Went over README expectations. Ryan will write everything for it and Sammy will format everything. Went over previous tasks. Blue potion is 30% less damage, red potion doubles damage for 10 seconds, green potion reduces enemy damage by 50 percent for 15 seconds. Ammo gives 13 ammo. Max of 666 ammo. Went over presentation. Ryan will start presentation and share it with everyone on Google Slides. In addition to what we went over in the last presentation, we will also touch on art direction. We created and assigned tasks for the weekend.
+
+
+**Sprint Planning 7/27/2020**
+**1:05-1:26**
+
+Held retrospective. Showed progress and closed tasks. Next weapon will be a semi-automatic AR-15. Chose name “Faithless”. Sammy was not present at the meeting. Sammy was caught up later in the day. 
+
+**Sprint Planning 7/29/2020**
+**1:02-1:36**
+
+Showed progress and closed tasks. Sammy lost progress but will finish AR-15 by the end of today. Assigned new tasks. Going to try to implement custom face onto Doomguy’s face by Friday but the scope of the task is unknown on the programming end. Went over presentation. Myrissa will present the art slide that she made and Sammy will present a Doom engine slide that he will make. 
+
+**Sprint Planning 7/31/2020**
+**1:00-1:09**
+
+Showed progress and closed tasks. Went over README and will finishing getting everything in it. Briefly went over presentation. 
